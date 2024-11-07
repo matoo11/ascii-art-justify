@@ -53,5 +53,16 @@ func AlignASCII(input []string, alignType string) {
 }
 
 func Justify(input []string, terminalWidth int) []string {
-   
+
+    fmt.Println(input)
+    isSpace := false
+    for _, line := range input{
+        isSpace = false
+        if line == "      "{
+            isSpace = true
+        }
+    } 
+    fmt.Print(isSpace)
+    return input
 }
+
