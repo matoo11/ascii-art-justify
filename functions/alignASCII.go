@@ -28,6 +28,13 @@ func AlignASCII(input []string, alignType string) {
 		return
 	}
 
+	for _, line := range input {
+		if len(line) > terminalWidth {
+			fmt.Println("ERROR: Input exceeds terminal width")
+			return
+		}
+	}
+
 	switch alignType {
 	case "right":
 		for _, line := range input {
